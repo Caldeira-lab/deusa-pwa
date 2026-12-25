@@ -3,7 +3,7 @@ DEUSA — PWA de teste 0.1
 O QUE ESTA VERSÃO TEM
 - Início com resumo e previsão estimada
 - Calendário mensal
-- Registro de início e fim da menstruação
+- Registro do início, acompanhamento em andamento e finalização da menstruação
 - Registro de sintomas e intensidade
 - Diário pessoal
 - Histórico e estatísticas básicas
