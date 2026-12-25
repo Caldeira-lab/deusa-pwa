@@ -1,0 +1,33 @@
+DEUSA — PWA de teste 0.1
+
+O QUE ESTA VERSÃO TEM
+- Início com resumo e previsão estimada
+- Calendário mensal
+- Registro de início e fim da menstruação
+- Registro de sintomas e intensidade
+- Diário pessoal
+- Histórico e estatísticas básicas
+- Conteúdo educativo geral
+- Configurações e teste de notificação
+- Exportação e restauração de backup JSON
+- Armazenamento local no navegador
+- Estrutura PWA com service worker
+
+IMPORTANTE
+- Use dados fictícios durante os testes iniciais.
+- Os dados ficam neste navegador/aparelho; não há sincronização em nuvem.
+- Faça backup antes de limpar dados do navegador ou trocar de aparelho.
+- A previsão é estimativa e não serve como contracepção nem diagnóstico.
+- Notificações dependem de suporte e permissões do navegador/sistema.
+- Para instalar como PWA, publique em um endereço HTTPS.
+- Esta versão é um protótipo funcional inicial e precisa de testes antes de uso com dados reais.
+
+ARQUIVOS
+- index.html: estrutura
+- styles.css: visual
+- app.js: funcionalidades
+- manifest.json: configuração PWA
+- sw.js: cache/offline
+- icons/deusa.svg: símbolo
+
+Para rodar localmente, sirva a pasta por um servidor HTTP. Service workers não funcionam abrindo index.html diretamente por file://.
